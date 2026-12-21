@@ -14,14 +14,15 @@ assets/site.css         Shared style for every page (light and dark)
 
 Each app owns its folder, so its URLs never change when another app is added:
 
-- Naplio: https://utkarshdalwadi.github.io/naplio/ and https://utkarshdalwadi.github.io/naplio/privacy/
+- Evenfall: https://utkarshdalwadi.github.io/evenfall/ and https://utkarshdalwadi.github.io/evenfall/privacy/
+- `naplio/` only redirects to `evenfall/` (the app's old name); keep it so old links keep working.
 
 ## Adding an app
 
-1. Copy `naplio/` to `<app>/` (lowercase, no spaces) and rewrite both pages.
+1. Copy `evenfall/` to `<app>/` (lowercase, no spaces) and rewrite both pages.
 2. Add a card for it in `index.html`.
 3. Use `https://utkarshdalwadi.github.io/<app>/privacy/` as the privacy policy URL in Google Play and App Store Connect.
 
 ## Changing a policy
 
-Edit the app's `privacy/index.html`, update its effective date, and keep the app repository's copy in step (Naplio: `privacy-policy/index.html`). `.nojekyll` makes Pages serve the files as they are.
+Edit the app's `privacy/index.html`, update its effective date, and keep the app repository's copy in step (Evenfall: `privacy-policy/index.html`). `.nojekyll` makes Pages serve the files as they are.
